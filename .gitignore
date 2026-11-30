@@ -1,0 +1,14 @@
+# Unity 會在匯入專案時重建這些目錄。
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# Unity 為 IDE 產生的專案檔。
+/.vs/
+/*.csproj
+/*.sln
+/*.slnx
